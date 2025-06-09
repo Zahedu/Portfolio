@@ -66,4 +66,4 @@ MIT License. See LICENSE for details.
 
 Contact
 
-For any questions or collaboration, reach out at Zahedu@outlook.it.
+For any questions or collaboration, reach out at zahedudev@outlook.it.
