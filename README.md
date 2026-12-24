@@ -1,4 +1,4 @@
-# 3D Portfolio
+# Portfolio
 
 A modern, interactive 3D portfolio built with React, Three.js, and other cutting-edge web technologies. A fun project to explore 3D web development, experiment with animations, and push the boundaries of what's possible in the browser.
 
